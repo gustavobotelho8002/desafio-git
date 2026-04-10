@@ -8,4 +8,6 @@ foco,
 
 dedicacao,
 
-aprendizagem
+aprendizagem,
+
+responsabilidade
